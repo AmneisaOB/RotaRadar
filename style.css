@@ -1,0 +1,14 @@
+root {
+  /* Comp colors */
+  --primary: #0284c7;
+  --primary-dark: #0369a1;
+  --primary-light: #e0f2fe;
+  --accent: #e85d04;
+  --accent_light: #fff3eb;
+  --border: #e2e8f0;
+  /* Text colors */
+  --text-main: #0f172a;
+  --text-secondary: #475569;
+  --muted: #64748b;
+  --surface: #ffffff;
+}
