@@ -93,5 +93,74 @@
         <button class="chip chip-deal" id="chipDealsBtn">Top Deals</button>
       </div>
     </section>
+
+    <!-- Main content -->
+    <main class="container main-layout">
+      <div class="mobile-filter-bar">
+        <button class="btn-outline">☰ Filter results</button>
+      </div>
+      <!-- Sidebar filters -->
+      <aside class="sidebar">
+        <div class="filter-header">
+          <h3>Filter results</h3>
+          <button class="btn-link">Reset all</button>
+        </div>
+
+        <div class="filter-group">
+          <label for="styleFilters">* Travel style:</label>
+          <select id="styleFilters">
+            <option value="All">All styles</option>
+            <option value="Cultural">Cultural</option>
+            <option value="Adventure">Adventure</option>
+            <option value="Luxury">Luxury</option>
+            <option value="Coastal">Coastal</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="groupFilter">* Group Type: </label>
+          <select id="groupFilter">
+            <option value="All">All Group Types</option>
+            <option value="Small Group">Small Group</option>
+            <option value="Private">Private Tour</option>
+            <option value="Guided Group">Guided Group</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="durationFilter">* Length:</label>
+          <select id="durationFilter">
+            <option value="All">Any Length</option>
+            <option value="short">1 – 5 Days</option>
+            <option value="medium">6 – 8 Days</option>
+            <option value="long">9+ Days</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="priceRange"
+            >Max Price: <strong id="priceRangeVal">$3,000</strong></label
+          >
+          <input
+            type="range"
+            id="priceRange"
+            min="500"
+            max="3000"
+            step="50"
+            value="3000"
+          />
+          <div class="range-labels">
+            <span id="minPriceLabel">$500</span>
+            <span id="maxPriceLabel">$3,000</span>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <label class="checkbox-label">
+            <input type="checkbox" id="dealsOnlyCheck" />
+            <span>Show deals & discounts only</span>
+          </label>
+        </div>
+      </aside>
+    </main>
   </body>
 </html>
