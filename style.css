@@ -272,3 +272,52 @@ option::checkmark {
 .trust-items strong {
   color: var(--primary);
 }
+
+/* Quick Chips */
+.quick-filters-wrap {
+  padding-top: 22px;
+}
+
+.quick-chips {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.chip {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  padding: 7px 16px;
+  border-radius: 99px;
+  font-size: 1.4rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.chip:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.chip.active {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #fff;
+}
+
+.chip-deal.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+.chip-deal {
+  color: var(--accent);
+  border: 1px solid var(--accent);
+}
+.chip-deal:hover {
+  color: var(--surface);
+  background-color: var(--accent);
+  border: 1px solid var(--accent);
+}
