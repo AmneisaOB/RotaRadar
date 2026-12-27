@@ -249,3 +249,26 @@ option::checkmark {
 .btn-primary:active {
   transform: scale(0.98);
 }
+
+/* Trust Bar */
+.trust-bar {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 14px 0;
+}
+.trust-bar span {
+  font-weight: bold;
+}
+
+.trust-items {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 1.4rem;
+  color: var(--text-secondary);
+}
+
+.trust-items strong {
+  color: var(--primary);
+}
