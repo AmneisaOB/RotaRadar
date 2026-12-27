@@ -21,6 +21,7 @@
 
 html {
   scroll-behavior: smooth;
+  font-size: 62.5%;
 }
 
 body {
@@ -106,7 +107,7 @@ select::picker-icon {
   color: var(--surface);
   transition: rotate 0.15s ease-in;
 }
-select::picker-icon:hover {
+select:hover::picker-icon {
   color: #ededeb;
 }
 
@@ -143,4 +144,108 @@ option:checked {
 option::checkmark {
   content: "✓";
   margin-left: auto;
+}
+
+/* Hero */
+
+.hero {
+  background:
+    linear-gradient(rgba(12, 45, 72, 0.74), rgba(12, 45, 72, 0.8)),
+    url("assets/images/hero-bg.jpg") center/cover no-repeat,
+    linear-gradient(135deg, #0c4a6e 0%, #0284c7 50%, #075985 100%);
+  color: #fff;
+  padding: 72px 0 64px;
+  text-align: center;
+}
+
+.hero-kicker {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  padding: 5px 14px;
+  border-radius: 99px;
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+.hero h1 {
+  font-size: 4.1rem;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.6rem;
+  opacity: 0.92;
+  max-width: 650px;
+  margin: 0 auto 28px;
+}
+.search-bar {
+  display: flex;
+  max-width: 780px;
+  margin: 0 auto;
+  background: var(--surface);
+  padding: 6px;
+  border-radius: 12px;
+  gap: 8px;
+  box-shadow: 0 12px 34px rgba(0, 0, 0, 0.22);
+}
+.search-bar input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 1.6rem;
+  padding: 10px 14px;
+}
+
+.search-bar select {
+  background-color: var(--surface);
+  color: var(--text-main);
+  border-left: 1px solid var(--border);
+  border-radius: 0px;
+  outline: none;
+  transition: 0.1s;
+}
+.search-bar select::picker-icon {
+  color: var(--text-main);
+  transition: rotate 0.15s ease-in;
+}
+.search-bar select:hover {
+  background-color: var(--primary-dark);
+  color: #ededeb;
+  border-radius: 8px;
+}
+.search-bar select:hover::picker-icon {
+  color: #ededeb;
+}
+.hero-stats {
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+  flex-wrap: wrap;
+  margin-top: 24px;
+  font-size: 1.4rem;
+  opacity: 0.92;
+}
+.btn-primary {
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 1.3rem;
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    transform 0.1s;
+}
+
+.btn-primary:hover {
+  background: var(--primary-dark);
+}
+
+.btn-primary:active {
+  transform: scale(0.98);
 }
