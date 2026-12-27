@@ -149,7 +149,7 @@ option:checked {
 .hero {
   background:
     linear-gradient(rgba(12, 45, 72, 0.74), rgba(12, 45, 72, 0.8)),
-    url("assets/images/hero-bg.jpg") center/cover no-repeat,
+    url("./assets/images/hero-bg.jpg") center/cover no-repeat,
     linear-gradient(135deg, #0c4a6e 0%, #0284c7 50%, #075985 100%);
   color: #fff;
   padding: 72px 0 64px;
