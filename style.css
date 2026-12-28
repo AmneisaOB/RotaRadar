@@ -247,6 +247,27 @@ option:checked {
 .btn-primary:active {
   transform: scale(0.98);
 }
+.btn-outline {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 14px 14px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  color: var(--text);
+  transition: all 0.15s;
+}
+
+.btn-outline:hover {
+  border-color: #cbd5e1;
+  background: #f8fafc;
+}
+
+.btn-outline.active {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-light);
+}
 
 /* Trust Bar */
 .trust-bar {
