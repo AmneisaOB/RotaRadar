@@ -47,15 +47,24 @@ A companion design kit is included in the [`figma/`](./figma) folder containing 
 
 ```text
 rota-radar-v4/
-├── index.html          # Main semantic HTML layout
-├── style.css           # Responsive styling & Ocean Blue CSS variables
-├── data.js             # Tour catalog data & currency exchange rates
-├── app.js              # Filtering, sorting, modal, favorites & toast logic
-├── README.md           # Project documentation
-└── assets/
-    ├── icons/
-    │   ├── logo.svg    # RotaRadar brand wordmark & compass icon
-    │   └── favicon.svg # Browser tab favicon
-    └── images/         # Local destination photos (optional)
-        └── README.txt  # Expected image filenames
-
+├── index.html                  # Main semantic HTML layout
+├── style.css                   # Responsive styling & Ocean Blue CSS variables
+├── data.js                     # Tour catalog data & currency exchange rates
+├── app.js                      # Filtering, sorting, modal, favorites & toast logic
+├── README.md                   # Project documentation
+├── assets/
+│   ├── icons/
+│   │   ├── logo.svg            # RotaRadar brand wordmark & compass icon
+│   │   └── favicon.svg         # Browser tab favicon
+│   └── images/                 # Local destination photos (optional)
+│       └── README.txt          # Expected image filenames
+└── figma/                      # Editable design kit ready for Figma import
+    ├── README.md               # Step-by-step Figma import guide
+    ├── pages/
+    │   ├── 01-style-guide.svg  # Colors, typography, spacing & grid specs
+    │   ├── 02-home-desktop.svg # Desktop landing & results view (1440px)
+    │   ├── 03-tour-detail-modal.svg # Tour details & booking modal
+    │   ├── 04-components.svg   # UI components library (buttons, chips, toast)
+    │   └── 05-mobile-view.svg  # Responsive mobile layout (390px)
+    └── tokens/
+        └── design-tokens.json  # Design tokens (Tokens Studio compatible)
