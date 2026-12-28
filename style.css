@@ -408,3 +408,223 @@ option:checked {
 .checkbox-label span {
   font-size: 1.3rem;
 }
+
+.results-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+.tours-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* TourRadar-style Horizontal Tour Card */
+.tour-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 280px 1fr 195px;
+  box-shadow: var(--shadow);
+  transition:
+    box-shadow 0.2s,
+    border-color 0.2s,
+    transform 0.2s;
+}
+
+.tour-card:hover {
+  box-shadow: var(--shadow-hover);
+  border-color: #cbd5e1;
+  transform: translateY(-2px);
+}
+
+.card-img-wrap {
+  position: relative;
+  min-height: 225px;
+  background: linear-gradient(135deg, #0284c7 0%, #0369a1 100%);
+  overflow: hidden;
+}
+
+.card-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.tour-card:hover .card-img-wrap img {
+  transform: scale(1.04);
+}
+
+.discount-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: 800;
+  padding: 4px 9px;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.fav-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: rgba(255, 255, 255, 0.94);
+  border: none;
+  border-radius: 50%;
+  width: 34px;
+  height: 34px;
+  font-size: 1.76rem;
+  cursor: pointer;
+  color: #94a3b8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition:
+    transform 0.15s,
+    color 0.15s;
+}
+
+.fav-btn:hover {
+  transform: scale(1.1);
+}
+
+.fav-btn.saved {
+  color: #e11d48;
+}
+
+.card-center {
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.card-top-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.style-pill {
+  background: var(--primary-light);
+  color: var(--primary);
+  font-size: 1.18rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 99px;
+}
+
+.rating-text {
+  font-size: 1.36rem;
+  font-weight: 700;
+  color: #d97706;
+}
+
+.reviews-count {
+  font-size: 1.3rem;
+  color: var(--muted);
+}
+
+.card-title {
+  font-size: 1.9rem;
+  font-weight: 800;
+  color: var(--text);
+  line-height: 1.3;
+  cursor: pointer;
+}
+
+.card-title:hover {
+  color: var(--primary);
+}
+
+.card-route {
+  font-size: 1.4rem;
+  color: var(--text-secondary);
+}
+
+.card-specs {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 6px 14px;
+  margin-top: 4px;
+  font-size: 1.3rem;
+  color: var(--text-secondary);
+}
+
+.card-specs strong {
+  color: var(--text);
+}
+
+.inclusions-row {
+  margin-top: auto;
+  padding-top: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.inc-tag {
+  font-size: 1.2rem;
+  background: #f1f5f9;
+  color: var(--text-secondary);
+  padding: 3px 9px;
+  border-radius: 6px;
+}
+
+.card-right {
+  border-left: 1px solid var(--border);
+  padding: 18px 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: #fcfdfd;
+}
+
+.duration-box {
+  font-size: 1.3rem;
+  color: var(--muted);
+}
+
+.duration-box strong {
+  display: block;
+  font-size: 1.15rem;
+  color: var(--text);
+}
+
+.price-box {
+  margin: 10px 0;
+}
+
+.price-from {
+  font-size: 1.25rem;
+  color: var(--muted);
+}
+
+.price-old {
+  font-size: 1.3rem;
+  color: var(--muted);
+  text-decoration: line-through;
+  display: block;
+}
+
+.price-now {
+  font-size: 2.3rem;
+  font-weight: 800;
+  color: var(--primary);
+}
+
+.card-right .btn-primary {
+  width: 100%;
+  text-align: center;
+}

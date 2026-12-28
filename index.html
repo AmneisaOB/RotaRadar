@@ -161,6 +161,20 @@
           </label>
         </div>
       </aside>
+      <section class="results-area">
+        <div class="results-toolbar">
+          <p><strong id="resultsCount">0</strong> adventures found</p>
+          <select id="sortSelect" aria-label="Sort tours">
+            <option value="popular">Sort by: Popularity</option>
+            <option value="price-low">Price: Lowest first</option>
+            <option value="price-high">Price: Highest first</option>
+            <option value="rating">Review Score: Highest</option>
+            <option value="duration">Duration: Shortest first</option>
+          </select>
+        </div>
+
+        <div id="toursList" class="tours-list"></div>
+      </section>
     </main>
   </body>
 </html>
