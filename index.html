@@ -20,12 +20,16 @@
           <a href="">How it works</a>
         </nav>
         <div class="nav-actions">
-          <select id="Select" aria-label="Select Currency">
+          <select id="currencySelect" aria-label="Select Currency">
             <label>Select Currency</label>
             <option value="USD">USD ($)</option>
             <option value="EUR">EUR (€)</option>
             <option value="TRY">TRY (₺)</option>
           </select>
+          <button id="favoritesFilterBtn" class="btn-outline">
+            <span class="heart-icon">♥</span> Saved (<span id="favCount">0</span
+            >)
+          </button>
         </div>
       </div>
     </header>
