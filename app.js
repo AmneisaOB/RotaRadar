@@ -157,7 +157,7 @@ function openTourModal(id) {
     <p class="modal-meta">
       Operated by <strong>${tour.operator}</strong> • ${tour.route} • ${tour.durationDays} Days • ★ ${tour.rating.toFixed(1)} (${tour.reviews} reviews)
     </p>
-    <p style="margin-bottom:14px;">${tour.description}</p>
+    <p style="margin-bottom:14px; font-size:1.6rem;">${tour.description}</p>
 
     <div class="inc-exc-grid">
       <div class="inc-exc-box">
@@ -175,11 +175,11 @@ function openTourModal(id) {
 
     <div class="booking-box">
       <div class="booking-field">
-        <label for="bookDate"><strong>Departure Date</strong></label>
+        <label for="bookDate" style="font-size:1.2rem; border-radius:6px;"><strong>Departure Date</strong></label>
         <input type="date" id="bookDate" value="2027-05-15" />
       </div>
       <div class="booking-field">
-        <label for="bookGuests"><strong>Travelers</strong></label>
+        <label for="bookGuests" style="font-size:1.2rem; border-radius:6px;"><strong>Travelers</strong></label>
         <select id="bookGuests">
           <option value="1">1 Traveler</option>
           <option value="2" selected>2 Travelers</option>
@@ -188,7 +188,7 @@ function openTourModal(id) {
         </select>
       </div>
       <div>
-        <div style="font-size:0.8rem; color:#475569;">Total Price</div>
+        <div style="font-size:1.2rem; color:#475569;">Total Price</div>
         <div id="bookingTotal" class="price-now">${formatPrice(tour.priceUSD * 2)}</div>
       </div>
       <button id="confirmBookBtn" class="btn-primary">Confirm Reservation</button>
