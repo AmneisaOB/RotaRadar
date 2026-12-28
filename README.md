@@ -36,10 +36,10 @@ A companion design kit is included in the [`figma/`](./figma) folder containing 
 - `design-tokens.json` (compatible with Tokens Studio for Figma
 
 ## Author
-Developed by Muhammed Faris Hamvi.
+-Developed by Muhammed Faris Hamvi.
 
-##License
-This project is open source and available under the MIT License.
+## License
+-This project is open source and available under the MIT License.
 
 ---
 
