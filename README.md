@@ -46,7 +46,7 @@ A companion design kit is included in the [`figma/`](./figma) folder containing 
 ## Project Structure
 
 ```text
-rota-radar-v4/
+rota-radar/
 ├── index.html                  # Main semantic HTML layout
 ├── style.css                   # Responsive styling & Ocean Blue CSS variables
 ├── data.js                     # Tour catalog data & currency exchange rates
