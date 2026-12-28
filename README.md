@@ -24,6 +24,23 @@
 - **Responsive Design & Graceful Fallbacks:** Adapts smoothly from desktop horizontal cards to single-column mobile views with a collapsible filter drawer and gradient image fallbacks.
 - **Ocean Blue Design System:** Clean visual hierarchy built around `#0284c7` (Primary), `#0369a1` (Hover), `#e0f2fe` (Light Surface), and `#e85d04` (Accent Orange).
 
+
+## Design Assets (Figma Kit)
+
+A companion design kit is included in the [`figma/`](./figma) folder containing editable SVG frames for:
+- Style Guide (Colors, Typography, Spacing, Grid)
+- Home Desktop (`1440px`)
+- Tour Detail Modal
+- UI Components Library
+- Mobile View (`390px`)
+- `design-tokens.json` (compatible with Tokens Studio for Figma
+
+## Author
+Developed by Muhammed Faris Hamvi.
+
+##License
+This project is open source and available under the MIT License.
+
 ---
 
 ## Project Structure
@@ -41,3 +58,4 @@ rota-radar-v4/
     │   └── favicon.svg # Browser tab favicon
     └── images/         # Local destination photos (optional)
         └── README.txt  # Expected image filenames
+
