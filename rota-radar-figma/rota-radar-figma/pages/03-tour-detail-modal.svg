@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="920" viewBox="0 0 900 920">
+  <rect width="900" height="920" fill="#0f172a" fill-opacity="0.1"/>
+  <rect x="40" y="30" width="820" height="860" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  <!-- Image Banner -->
+  <rect x="68" y="58" width="764" height="240" rx="12" fill="#0284c7"/>
+  <text x="450" y="186" text-anchor="middle" font-family="Segoe UI, Arial" font-size="18" font-weight="700" fill="#e0f2fe">Tour Hero Image (16:9 / 764×240)</text>
+  <!-- Title & Save -->
+  <rect x="68" y="320" width="170" height="24" rx="12" fill="#e0f2fe"/>
+  <text x="153" y="336" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="700" fill="#0284c7">Cultural • Small Group</text>
+  <text x="68" y="378" font-family="Segoe UI, Arial" font-size="26" font-weight="800" fill="#0f172a">Cappadocia &amp; Istanbul Highlights</text>
+  <text x="68" y="406" font-family="Segoe UI, Arial" font-size="13" fill="#64748b">Operated by <tspan font-weight="700" fill="#0f172a">Anatolia Journeys</tspan> • Istanbul → Cappadocia → Pamukkale • 7 Days • ★ 4.9</text>
+  <rect x="710" y="336" width="122" height="36" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="771" y="359" text-anchor="middle" font-family="Segoe UI, Arial" font-size="13" font-weight="600" fill="#0f172a">♡ Save tour</text>
+
+  <!-- Included / Excluded -->
+  <rect x="68" y="434" width="372" height="120" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="88" y="462" font-family="Segoe UI, Arial" font-size="14" font-weight="700" fill="#0284c7">What's Included</text>
+  <text x="88" y="488" font-family="Segoe UI, Arial" font-size="13" fill="#475569">✓ Accommodation</text>
+  <text x="88" y="510" font-family="Segoe UI, Arial" font-size="13" fill="#475569">✓ Guide &amp; Meals</text>
+  <text x="88" y="532" font-family="Segoe UI, Arial" font-size="13" fill="#475569">✓ Domestic Flight</text>
+
+  <rect x="460" y="434" width="372" height="120" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="480" y="462" font-family="Segoe UI, Arial" font-size="14" font-weight="700" fill="#64748b">Not Included</text>
+  <text x="480" y="488" font-family="Segoe UI, Arial" font-size="13" fill="#475569">✕ International flights</text>
+  <text x="480" y="510" font-family="Segoe UI, Arial" font-size="13" fill="#475569">✕ Hot air balloon ride</text>
+  <text x="480" y="532" font-family="Segoe UI, Arial" font-size="13" fill="#475569">✕ Travel insurance</text>
+
+  <!-- Accordion Itinerary -->
+  <text x="68" y="592" font-family="Segoe UI, Arial" font-size="18" font-weight="700" fill="#0f172a">Day-by-Day Itinerary</text>
+  <rect x="68" y="610" width="764" height="76" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="88" y="636" font-family="Segoe UI, Arial" font-size="14" font-weight="700" fill="#0f172a">Day 1: Arrival in Istanbul</text>
+  <text x="88" y="662" font-family="Segoe UI, Arial" font-size="13" fill="#475569">Airport pickup, hotel check-in, and welcome Turkish dinner in Sultanahmet.</text>
+  <rect x="68" y="698" width="764" height="44" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="88" y="725" font-family="Segoe UI, Arial" font-size="14" font-weight="700" fill="#0f172a">Day 2: Historic Old City</text>
+
+  <!-- Booking Box -->
+  <rect x="68" y="772" width="764" height="88" rx="12" fill="#e0f2fe" stroke="#bae6fd"/>
+  <text x="92" y="800" font-family="Segoe UI, Arial" font-size="12" font-weight="700" fill="#0c4a6e">Departure Date</text>
+  <rect x="92" y="808" width="160" height="36" rx="8" fill="#ffffff" stroke="#bae6fd"/>
+  <text x="108" y="831" font-family="Segoe UI, Arial" font-size="13" fill="#0f172a">2027-05-15</text>
+
+  <text x="272" y="800" font-family="Segoe UI, Arial" font-size="12" font-weight="700" fill="#0c4a6e">Travelers</text>
+  <rect x="272" y="808" width="150" height="36" rx="8" fill="#ffffff" stroke="#bae6fd"/>
+  <text x="288" y="831" font-family="Segoe UI, Arial" font-size="13" fill="#0f172a">2 Travelers ▾</text>
+
+  <text x="456" y="802" font-family="Segoe UI, Arial" font-size="12" fill="#475569">Total Price</text>
+  <text x="456" y="834" font-family="Segoe UI, Arial" font-size="24" font-weight="800" fill="#0284c7">$1,780</text>
+
+  <rect x="604" y="796" width="206" height="44" rx="8" fill="#0284c7"/>
+  <text x="707" y="823" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14" font-weight="700" fill="#ffffff">Confirm Reservation</text>
+</svg>

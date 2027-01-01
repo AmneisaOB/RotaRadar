@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="560" viewBox="0 0 1100 560">
+  <rect width="1100" height="560" fill="#f8fafc"/>
+  <text x="48" y="54" font-family="Segoe UI, Arial" font-size="26" font-weight="800" fill="#0f172a">RotaRadar — UI Components</text>
+
+  <!-- Buttons -->
+  <text x="48" y="108" font-family="Segoe UI, Arial" font-size="15" font-weight="700" fill="#475569">Buttons</text>
+  <rect x="48" y="126" width="150" height="42" rx="8" fill="#0284c7"/>
+  <text x="123" y="152" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14" font-weight="700" fill="#ffffff">Primary</text>
+
+  <rect x="216" y="126" width="150" height="42" rx="8" fill="#0369a1"/>
+  <text x="291" y="152" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14" font-weight="700" fill="#ffffff">Primary Hover</text>
+
+  <rect x="384" y="126" width="150" height="42" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="459" y="152" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14" font-weight="600" fill="#0f172a">Outline</text>
+
+  <rect x="552" y="126" width="150" height="42" rx="8" fill="#fff3eb" stroke="#e85d04"/>
+  <text x="627" y="152" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14" font-weight="600" fill="#e85d04">♥ Saved Active</text>
+
+  <!-- Badges & Chips -->
+  <text x="48" y="220" font-family="Segoe UI, Arial" font-size="15" font-weight="700" fill="#475569">Badges &amp; Quick Filter Chips</text>
+  <rect x="48" y="238" width="90" height="28" rx="14" fill="#e0f2fe"/>
+  <text x="93" y="257" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="700" fill="#0284c7">Cultural</text>
+
+  <rect x="154" y="238" width="84" height="28" rx="6" fill="#e85d04"/>
+  <text x="196" y="257" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="800" fill="#ffffff">-21% OFF</text>
+
+  <rect x="254" y="238" width="110" height="28" rx="6" fill="#f1f5f9"/>
+  <text x="309" y="257" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#475569">✓ Guide Included</text>
+
+  <!-- Inputs -->
+  <text x="48" y="324" font-family="Segoe UI, Arial" font-size="15" font-weight="700" fill="#475569">Form Inputs</text>
+  <rect x="48" y="342" width="280" height="42" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="64" y="368" font-family="Segoe UI, Arial" font-size="13" fill="#94a3b8">Search destination...</text>
+
+  <rect x="348" y="342" width="220" height="42" rx="8" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="364" y="368" font-family="Segoe UI, Arial" font-size="13" fill="#0f172a">Active / Focus State</text>
+
+  <!-- Toast -->
+  <text x="48" y="440" font-family="Segoe UI, Arial" font-size="15" font-weight="700" fill="#475569">Toast Notification</text>
+  <rect x="48" y="458" width="380" height="46" rx="10" fill="#0f172a"/>
+  <text x="70" y="486" font-family="Segoe UI, Arial" font-size="13" font-weight="600" fill="#ffffff">✓ Saved "Cappadocia Highlights" to favorites ♥</text>
+</svg>

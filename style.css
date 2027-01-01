@@ -1006,3 +1006,34 @@ option:checked {
     grid-template-columns: 1fr;
   }
 }
+@media (max-width: 575px) {
+  .container {
+    padding: 0 14px;
+  }
+  .hero h1 {
+    font-size: 2.65rem;
+  }
+  .modal {
+    padding: 10px;
+  }
+  .modal-content {
+    padding: 18px 14px;
+    max-height: 92vh;
+  }
+  .modal-img {
+    height: 190px;
+  }
+  .booking-box {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .booking-box .btn-primary {
+    width: 100%;
+  }
+  .toast {
+    left: 14px;
+    right: 14px;
+    bottom: 14px;
+    text-align: center;
+  }
+}
